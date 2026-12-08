@@ -48,3 +48,4 @@ export default {
     return new Response("Method not allowed", { status: 405 });
   },
 };
+
